@@ -1,0 +1,6 @@
+{
+  "name": "ReyanshDesign",
+  "description": "An all-in-one Canva and Adobe Express design suite supporting graphic design, video grids, sheets, and documents with exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
